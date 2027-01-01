@@ -38,7 +38,7 @@ $$
 
 ## 2　先约定哪些窗口可以比较
 
-在整数区间 $I$ 取 $M=\operatorname{card}(I)\to\infty$，一行的值为 $m_i=f_i(n)\ge2$，列数 $k$ 固定。先提出两个版本，不对任意移动系数作无条件外推。
+在整数区间 $I$ 取 $M=\mathrm{card}(I)\to\infty$，一行的值为 $m_i=f_i(n)\ge2$，列数 $k$ 固定。先提出两个版本，不对任意移动系数作无条件外推。
 
 **固定族 F。** 固定一组次数至少一、正首项、在 $\mathbb Z[t]$ 中本原不可约、两两非有理数倍的整系数多项式。每个素数 $p$ 都存在一个模 $p$ 的类使乘积不为零。取 $M\le n<2M$；误差允许依赖整组多项式。
 
@@ -48,7 +48,7 @@ $$
 
 ## 3　猜想：容量与末端分布
 
-令 $\mathcal R=\{n\in I:\prod_i R_a(m_i)=1\}$，$R=\operatorname{card}(\mathcal R)$。在这个**同一个**样本中定义
+令 $\mathcal R=\{n\in I:\prod_i R_a(m_i)=1\}$，$R=\mathrm{card}(\mathcal R)$。在这个**同一个**样本中定义
 
 $$
 T_i(b,d)=\sum_{n\in\mathcal R}B_{b,d}(m_i),\qquad A=\sum_{n\in I}\prod_i P(m_i).
