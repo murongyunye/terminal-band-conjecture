@@ -5,7 +5,7 @@
 Author: Han Xue (薛涵), with derivation, computation and drafting assistance from Astra.  
 Preprint v0.1 · 2 January 2027
 
-> **Status.** This is a conjecture and research programme. It does **not** prove Goldbach, twin primes, \(n^2+1\) primes, Legendre's conjecture, or their polynomial analogues. No novelty claim is made and the draft has not been peer reviewed or formally verified in Lean.
+> **Status.** This is a conjecture and research programme. It does **not** prove Goldbach, twin primes, $n^2+1$ primes, Legendre's conjecture, or their polynomial analogues. No novelty claim is made and the draft has not been peer reviewed or formally verified in Lean.
 
 ## Files
 
@@ -18,16 +18,19 @@ Preprint v0.1 · 2 January 2027
 
 For a fixed admissible system of polynomial patterns, sieve every value up to its own cube root and remove square values. Each surviving non-prime cell is then either a prime or a product of two distinct primes. The conjecture fixes an `a`-threshold and proposes:
 
-1. **Capacity C:** the number \(R\) of fully surviving rows satisfies
-   \[
-   R=M(\log M)^{-k+o(1)}.
-   \]
-2. **Terminal-band distribution S:** for every fixed \(a\le b<d\le1/2\),
-   \[
-   \frac{T_i(b,d)}{R}\longrightarrow \frac{L(b,d)}{1+c_a},
-   \qquad
-   L(b,d)=\log\frac{d(1-b)}{b(1-d)},\quad c_a=\log\frac{1-a}{a}.
-   \]
+**1. Capacity C:** the number $R$ of fully surviving rows satisfies
+
+$$
+R=M(\log M)^{-k+o(1)}.
+$$
+
+**2. Terminal-band distribution S:** for every fixed $a\le b<d\le1/2$,
+
+$$
+\frac{T_i(b,d)}{R}\longrightarrow \frac{L(b,d)}{1+c_a},
+\qquad
+L(b,d)=\log\frac{d(1-b)}{b(1-d)},\quad c_a=\log\frac{1-a}{a}.
+$$
 
 The paper explains the exact meaning of the patterns, the conditional consequences, the average benchmark derived from the prime number theorem, and the remaining gaps.
 
