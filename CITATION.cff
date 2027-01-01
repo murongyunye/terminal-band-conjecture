@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+title: "Sieve to the Last Layer: Terminal-Band Distribution Conjecture for Prime-Pattern Systems"
+message: "This is a conjecture preprint, not a proof of the named classical problems. If you use it, cite the paper and exact repository revision."
+type: software
+version: "0.1.0"
+date-released: "2027-01-02"
+license: "Apache-2.0"
+repository-code: "https://github.com/murongyunye/terminal-band-conjecture"
+authors:
+  - family-names: "Xue"
+    given-names: "Han"
+    alias: "薛涵"
+    orcid: "https://orcid.org/0009-0004-9277-208X"
+abstract: >-
+  A conjecture preprint on the distribution of terminal factor bands among
+  surviving rows of admissible polynomial prime-pattern systems. It defines
+  R_a and coarse semiprime indicators B_a, formulates a capacity hypothesis
+  and a terminal-band distribution law, records an unconditional average
+  benchmark from the prime number theorem, and includes a finite Python
+  verification script. The paper proves none of the four classical problems
+  it discusses and makes no novelty claim.
+keywords:
+  - prime patterns
+  - Goldbach
+  - Legendre
+  - twin primes
+  - semiprimes
+  - conjecture
